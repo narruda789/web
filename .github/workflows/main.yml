@@ -12,6 +12,7 @@ jobs:
       uses: SamKirkland/FTP-Deploy-Action@v4.3.5
       with:
         server: ftp.arrudabaga.com
+        protocol: ftps
         local-dir: ./http/
         server-dir: /domains/arrudabaga.com/public_html/
         username: ${{ secrets.ftp_username }}
